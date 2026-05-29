@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.local
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# jupyter
+.ipynb_checkpoints/
+
+# notebook inputs / outputs (kept local; don't bloat the repo)
+*.pdf
+*.wav
+*.mp3
+*.m4a
+
+# macOS
+.DS_Store
