@@ -13,8 +13,8 @@ The notebook:
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/ruthships/ai-podcast-voicegeneration.git
-cd ai-podcast-voicegeneration
+git clone https://github.com/ruthships/eow-podcast-voicegeneration.git
+cd eow-podcast-voicegeneration
 ```
 
 ### 2. Install dependencies
